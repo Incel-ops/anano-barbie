@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anano Barbie</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: linear-gradient(135deg, #ffd1ec, #ffb3d9 50%, #ffe4f3);
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      overflow: hidden;
+    }
+    .center {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    h1 {
+      color: #d6267a;
+      font-size: clamp(2rem, 6vw, 4rem);
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+      text-shadow: 2px 2px 0 #fff;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    .girl {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 120px;
+      animation: bounce 1.2s ease-in-out infinite;
+    }
+    .arm {
+      transform-origin: 40px 70px;
+      animation: wave 0.8s ease-in-out infinite alternate;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes wave {
+      from { transform: rotate(-25deg); }
+      to { transform: rotate(25deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="center">
+    <h1>Hi Barbie Anano &lt;3</h1>
+  </div>
+
+  <svg class="girl" viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+    <!-- hair -->
+    <ellipse cx="60" cy="38" rx="30" ry="28" fill="#5a3825"/>
+    <!-- face -->
+    <circle cx="60" cy="42" r="22" fill="#ffe0c2"/>
+    <!-- eyes -->
+    <circle cx="52" cy="42" r="2.5" fill="#333"/>
+    <circle cx="68" cy="42" r="2.5" fill="#333"/>
+    <!-- smile -->
+    <path d="M52 52 Q60 58 68 52" stroke="#d6267a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- dress -->
+    <path d="M40 72 L80 72 L92 150 L28 150 Z" fill="#ff6fb5"/>
+    <!-- legs -->
+    <rect x="48" y="150" width="6" height="8" fill="#ffe0c2"/>
+    <rect x="66" y="150" width="6" height="8" fill="#ffe0c2"/>
+    <!-- waving arm -->
+    <g class="arm">
+      <line x1="40" y1="78" x2="18" y2="50" stroke="#ffe0c2" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <!-- other arm -->
+    <line x1="80" y1="78" x2="100" y2="105" stroke="#ffe0c2" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+</body>
+</html>
